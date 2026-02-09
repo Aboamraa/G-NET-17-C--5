@@ -156,11 +156,86 @@
             //}
             #endregion
 
+            #region P3 Q1
+            //double num1, num2, result;
+            //char op = 'e';
 
+            //Console.Write("Enter first number: ");
+            //while (!double.TryParse(Console.ReadLine(), out num1))
+            //{
+            //    Console.ForegroundColor = ConsoleColor.Red;
+            //    Console.WriteLine("Invalid input. Please enter a valid number: ");
+            //    Console.ResetColor();
+            //    Console.WriteLine("Enter first number: ");
+
+            //}
+
+            //Console.Write("Enter operation (+,-,*,/): ");
+            //char.TryParse(Console.ReadLine(), out op);
+
+            //while (!Array.AsReadOnly<char>(['+', '-', '*', '/']).Contains(op))
+            //{
+            //    Console.ForegroundColor = ConsoleColor.Red;
+            //    Console.WriteLine("Invalid input. Please enter a valid operation (+,-,*,/): ");
+            //    Console.ResetColor();
+            //    Console.Write("Enter operation (+,-,*,/): ");
+            //    char.TryParse(Console.ReadLine(), out op);
+            //}
+
+            //Console.Write("Enter second number: ");
+            //while (!double.TryParse(Console.ReadLine(), out num2))
+            //{
+            //    Console.ForegroundColor = ConsoleColor.Red;
+            //    Console.WriteLine("Invalid input. Please enter a valid number: ");
+            //    Console.ResetColor();
+            //    Console.WriteLine("Enter second number: ");
+
+            //}
+            //result = op switch
+            //{
+            //    '+' => Add(num1, num2),
+            //    '-' => Subtract(num1, num2),
+            //    '*' => Multiply(num1, num2),
+            //    '/' => Divide(num1, num2),
+            //    _ => double.NaN
+            //};
+            //if (double.IsNaN(result))
+            //    Console.WriteLine("An Error Ocuared please enter valid operation");
+            //else
+            //    Console.WriteLine($"{num1} {op} {num2} = {result}");
+
+            #endregion
 
 
         }
 
+        #region P3 Q1
+        static double Add(double num1, double num2)
+        {
+            return num1 + num2;
+        }
+        static double Subtract(double num1, double num2)
+        {
+            return num1 - num2;
+        }
+        static double Multiply(double num1, double num2)
+        {
+            return num1 * num2;
+        }
+        static double Divide(double num1, double num2)
+        {
+            try
+            {
+                return num1 / num2;
+            }
+            catch (DivideByZeroException ex)
+            {
+                //Console.WriteLine("Error: Division by zero is not allowed.");
+                Console.WriteLine(ex.Message);
+                return double.NaN;
+            }
+        }
+        #endregion
 
 
     }
