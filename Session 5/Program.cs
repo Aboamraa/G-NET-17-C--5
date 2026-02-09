@@ -206,7 +206,20 @@
 
             #endregion
 
+            #region P3 Q2
+            //double radius, area, circumference;
+            //Console.Write("Enter the radius of the circle: ");
 
+            //while (!double.TryParse(Console.ReadLine(), out radius) || radius < 0)
+            //{
+            //    Console.ForegroundColor = ConsoleColor.Red;
+            //    Console.WriteLine("Invalid input. Please enter a valid non-negative number for the radius: ");
+            //    Console.ResetColor();
+            //    Console.Write("Enter the radius of the circle: ");
+            //}
+            //CalculateCircle(radius, out area, out circumference);
+            //Console.WriteLine($"For a circle with radius {radius}:\nArea = {area}\nCircumference = {circumference}");
+            #endregion
         }
 
         #region P3 Q1
@@ -237,6 +250,12 @@
         }
         #endregion
 
-
+        #region P3 Q2
+        static void CalculateCircle(double radius, out double area, out double circircumference)
+        {
+            area = Math.PI * Math.Pow(radius, 2);
+            circircumference = 2 * Math.PI * radius;
+        }
+        #endregion
     }
 }
