@@ -68,6 +68,54 @@
 
             #endregion
 
+            #region P2 Q1
+            //Console.Write("Enter Array Size: ");
+            //bool isParsed = int.TryParse(Console.ReadLine(), out int arraySize);
+            //while (!isParsed || arraySize <= 0)
+            //{
+            //    Console.WriteLine("Invalid input. Please enter a positive integer for the array size.");
+            //    isParsed = int.TryParse(Console.ReadLine(), out arraySize);
+            //}
+            //int[] numbers = new int[arraySize];
+            //for (int i = 0; i < arraySize; i++)
+            //{
+            //    isParsed = false;
+            //    while (!isParsed)
+            //    {
+            //        Console.Write($"Enter element #{i} in the array as int: ");
+            //        isParsed = int.TryParse(Console.ReadLine(), out numbers[i]);
+            //    }
+            //}
+
+            ////Calculate the Sum
+            //int sum = 0;
+            //double average = 0;
+            //int max = numbers[0];
+            //int min = numbers[0];
+            //int[] revercedArray = new int[arraySize];
+            //for (int i = 0, j = arraySize - 1; i < arraySize; i++)
+            //{
+            //    //calculate sum
+            //    sum += numbers[i];
+
+            //    //calculate max
+            //    if (numbers[i] > max)
+            //    {
+            //        max = numbers[i];
+            //    }
+            //    //calculate min
+            //    else if (numbers[i] < min)
+            //    {
+            //        min = numbers[i];
+            //    }
+            //    revercedArray[j] = numbers[i];
+            //    j--;
+            //}
+            ////calculate average
+            //average = (double)sum / arraySize;
+
+            //Console.Write($"Sum = {sum}\nAverage = {average}\nMax = {max}\nMin = {min}\nReverse = {String.Join(' ', revercedArray)}");
+            #endregion
 
 
 
