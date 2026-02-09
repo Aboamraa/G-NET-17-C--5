@@ -117,6 +117,44 @@
             //Console.Write($"Sum = {sum}\nAverage = {average}\nMax = {max}\nMin = {min}\nReverse = {String.Join(' ', revercedArray)}");
             #endregion
 
+            #region P2 Q2
+            //int[,] studentsGrades = new int[3, 4];
+            //for (int i = 0; i < studentsGrades.GetLength(0); i++)
+            //{
+            //    for (int j = 0; j < studentsGrades.GetLength(1); j++)
+            //    {
+            //        bool isParsed = false;
+            //        while (!isParsed)
+            //        {
+            //            Console.Write($"Enter grade #{j} for student #{i}: ");
+            //            isParsed = int.TryParse(Console.ReadLine(), out studentsGrades[i, j]);
+            //        }
+            //    }
+            //    Console.WriteLine("\n-------------------------------------------\n");
+            //}
+
+            //double[] studentAverage = new double[studentsGrades.GetLength(0)];
+            //for (int i = 0; i < studentsGrades.GetLength(0); i++)
+            //{
+            //    int sum = 0;
+            //    for (int j = 0; j < studentsGrades.GetLength(1); j++)
+            //    {
+            //        sum += studentsGrades[i, j];
+            //    }
+            //    studentAverage[i] = (double)sum / studentsGrades.GetLength(1);
+            //}
+
+            //double[] classAverage = new double[studentsGrades.GetLength(1)];
+            //for (int j = 0; j < studentsGrades.GetLength(1); j++)
+            //{
+            //    int sum = 0;
+            //    for (int i = 0; i < studentsGrades.GetLength(0); i++)
+            //    {
+            //        sum += studentsGrades[i, j];
+            //    }
+            //    classAverage[j] = (double)sum / studentsGrades.GetLength(0);
+            //}
+            #endregion
 
 
 
